@@ -1,0 +1,44 @@
+body {
+    flex-direction: column;
+    display: flex;
+   min-height: 80vh;
+    justify-content: center;
+    align-items: center;
+    background: #FF257E;
+}
+.container2 {
+    border: 1px solid orchid;
+    padding-left: 15px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    padding-right: 10px;
+}
+.image img {
+    margin-left: 0%;
+    text-align: center;
+    width: 350px;
+    height: 350px;
+} 
+.text h1 {
+    margin-left: 6%;
+    font-size: 24px;
+    font-family: 'Times New Roman', Times, serif;
+    text-overflow: ellipsis;
+    text-transform: uppercase;
+
+}
+.btns .btn2, .btn3 {
+    border: none;
+    margin-left: 10%;
+    width: 100px;
+    height: 50px;
+    background-color: cadetblue;
+    color: white;
+}
+.btn3:hover{
+    border-radius: 15%;
+}
+.btn2:hover {
+    transform:translateX(-150px) ;
+   transition: transform 0.3s ease;
+}
